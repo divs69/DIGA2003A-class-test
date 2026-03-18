@@ -1,0 +1,4 @@
+repository "repo example/repo example@11270647992561@cloud"
+  path "/"
+    br "/main"
+    co "/main"
